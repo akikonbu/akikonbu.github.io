@@ -10,10 +10,10 @@
 
     <!-- ヘッダーエリア -->
     <header class="header">
-        <div class="header-title">〜学校パソコン部マニュアル</div>
+        <div class="header-title">秋工パソコン部マニュアル</div>
         <nav class="header-nav">
             <!-- ホーム -->
-            <a class="nav-link" href="./index.html">
+            <a class="nav-link" href="../index.html">
                 <svg viewBox="0 0 24 24">
                     <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
                 </svg>
@@ -32,28 +32,49 @@
     <!-- メインコンテンツエリア -->
     <div class="main-container">
         <main class="content">
-            <h1>体験入学について</h1>
+            <h1>体験入学・体験入部について</h1>
+            <h2>体験入学</h2>
             <p>毎年なにか紹介したり、色々やらせてみたりと。やったもののデータの履歴を書いておく。参考にして見ても良いと思う。部長や部員は可能なら毎年更新をお願いしたい。</p>
 
-            <h2>活動履歴</h2>
-            <p><a href="./database/akikosai2025.html">2026年 - </a></p>
-            <p><a href="./database/akikosai2025.html">2025年 - </a></p>
-            <p><a href="./database/akikosai2025.html">2024年 - MicrobitやArduinoの使い方などについて</a></p>
+            <p><a href="./taikennyugaku2026.html">2026年 - MicroBit,Turbowarpのプログラムの紹介/体験</a></p>
+            <p><a href="./taikennyugaku2025.html">2025年 - 部活動紹介（使用ソフトなど）、</a></p>
+            <p><a href="./taikennyugaku2024.html">2024年 - MicrobitやArduinoの使い方などについて</a></p>
+            <h2>体験入部</h2>
+            <p>大まかな部活動紹介、マイクロビットやArduinoなどを軽く触らせる</p>
         </main>
     </div>
 
+<section id="search" class="search-section">
+    <h2>マニュアルを検索</h2>
+    <form id="search-form">
+        <label for="search-query">キーワード</label>
+        <div class="search-controls">
+            <input
+                id="search-query"
+                type="search"
+                placeholder="例：体育祭、GitHub"
+                autocomplete="off"
+                required
+            >
+            <button type="submit">検索</button>
+        </div>
+    </form>
+    <p id="search-status" aria-live="polite"></p>
+    <ul id="search-results"></ul>
+</section>
     <!-- フッターエリア -->
     <footer class="footer">
         <!-- 左側に部活のアイコン指定 -->
         <div class="club-icon-area">
-            <img src="./database/images/icon-akikonbu.png" alt="部活アイコン" onerror="this.style.display='none'; this.parentNode.innerText='Akikonbu';">
+            <img src="./images/icon-akikonbu.png" alt="部活アイコン" onerror="this.style.display='none'; this.parentNode.innerText='Akikonbu';">
         </div>
 
         <div class="footer-center-content">
             <!-- 下に少し小さく&copy -->
-            <span class="copyright">&copy; 2026 〜学校パソコン部</span>
+            <span class="copyright">&copy; 2026 秋田県立秋田工業高等学校パソコン部</span>
         </div>
     </footer>
+<script src="./_search.js" defer></script>
 
 </body>
 </html>

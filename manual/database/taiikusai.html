@@ -10,10 +10,10 @@
 
     <!-- ヘッダーエリア -->
     <header class="header">
-        <div class="header-title">〜学校パソコン部マニュアル</div>
+        <div class="header-title">秋工パソコン部マニュアル</div>
         <nav class="header-nav">
             <!-- ホーム -->
-            <a class="nav-link" href="./index.html">
+            <a class="nav-link" href="../index.html">
                 <svg viewBox="0 0 24 24">
                     <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
                 </svg>
@@ -32,33 +32,97 @@
     <!-- メインコンテンツエリア -->
     <div class="main-container">
         <main class="content">
+
             <h1>体育祭・体育大会について</h1>
             <p>毎年パソコン部では体育祭での得点の入力、電光掲示板に表示するパワーポイントの作成管理、名簿の管理等を行っている。準備や当日のやることが時間の割には多いので説明を書いておく。</p>
 
             <h2>準備内容</h2>
-            <p></p>
+            <p>
+            ・得点入力をするExcelの名簿を書き換える。Excelの編集方法は<a href="./undoukaiexcelhenshuu.html">こちら</a>を参考にしてください<br>
+            ・Excelがインストールされている+起動できるPCを二台以上動作確認する。</p>
+<details class="explanation">
+    <summary>なぜ二台以上必要ですか？</summary>
+    <div class="description">
+        間違いがないように入力時に最低二人で確認しながら入力する必要があるため。
+    </div>
+</details><p><br>
+            ・PowerPointまたは互換ソフトが入っているPCを一台以上動作確認する。</p>
+<details class="explanation">
+    <summary>なぜ一台以上必要ですか？</summary>
+    <div class="description">
+        スタジアムの電光掲示板に各クラス等の得点の表示を行いますが、(<a href="https://drive.proton.me/">PowerPointのデータ</a>)その時のPCやスライドのデータもパソコン部が管理しているため。
+    </div>
+</details><p><br>
+            ・もし、自分のPCを持っていてLibreOfficeなどが入っている場合それで編集しても構わない。<br>
+            ・荷造り<br>
+            　・PC三台以上, 充電コード三本, 箱ごと(マウス2〜/必要ならマウスパッド2...etc)
+            </p>
 
             <h2>当日作業内容</h2>
-            <p></p>
+            <p>
+            ・先生から午前中の得点の表を貰い、入力する<br>
+            ・100m走の結果を学年ごとに先生から貰う<br>
+            ・最終結果をパワーポイントの方に入力し、電光掲示板にだす<br>
+            ・忘れ物がないように片付てる<br>
+            </p>
 
             <h2>事後処理について</h2>
-            <p></p>
+            <p>
+            ・PCなどを元の場所にしっかり片付ける<br>
+            ・USBの何処かに運動会の毎年分のデータが入っているのでそこに当年分のデータを入れる<br>
+            </p>
+<!-- 
 
+〜とはのリダイレクトリンク
+用語
+<a href="./glossary/用語.html">⇨用語とは</a>
+ツール/アプリ
+<a href="./howtousetools/ツール.html">⇨ツールとは</a>
+           
+▼なにこれ？　の出し方コピペ用
+<details class="explanation">
+    <summary>質問文</summary>
+    <div class="description">
+        簡易解説
+    </div>
+</details>
+-->
         </main>
     </div>
+
+<section id="search" class="search-section">
+    <h2>マニュアルを検索</h2>
+    <form id="search-form">
+        <label for="search-query">キーワード</label>
+        <div class="search-controls">
+            <input
+                id="search-query"
+                type="search"
+                placeholder="例：体育祭、GitHub"
+                autocomplete="off"
+                required
+            >
+            <button type="submit">検索</button>
+        </div>
+    </form>
+    <p id="search-status" aria-live="polite"></p>
+    <ul id="search-results"></ul>
+</section>
 
     <!-- フッターエリア -->
     <footer class="footer">
         <!-- 左側に部活のアイコン指定 -->
         <div class="club-icon-area">
-            <img src="./database/images/icon-akikonbu.png" alt="部活アイコン" onerror="this.style.display='none'; this.parentNode.innerText='Akikonbu';">
+            <img src="./images/icon-akikonbu.png" alt="部活アイコン" onerror="this.style.display='none'; this.parentNode.innerText='Akikonbu';">
         </div>
 
         <div class="footer-center-content">
             <!-- 下に少し小さく&copy -->
-            <span class="copyright">&copy; 2026 〜学校パソコン部</span>
+            <span class="copyright">&copy; 2026 秋田県立秋田工業高等学校パソコン部</span>
         </div>
     </footer>
+<script src="../script.js" defer></script>
+<script src="../_search.js" defer></script>
 
 </body>
 </html>

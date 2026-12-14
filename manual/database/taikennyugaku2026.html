@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>パソコン部マニュアル</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- ヘッダーエリア -->
+    <header class="header">
+        <div class="header-title">秋工パソコン部マニュアル</div>
+        <nav class="header-nav">
+            <!-- ホーム -->
+            <a class="nav-link" href="../index.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                </svg>
+                <span>ホーム</span>
+            </a>
+            <!-- 検索 後で色々治す -->
+            <a class="nav-link" href="#search">
+                <svg viewBox="0 0 24 24">
+                    <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                </svg>
+                <span>検索</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- メインコンテンツエリア -->
+    <div class="main-container">
+        <main class="content">
+            <h1>体験入学2026</h1>
+           <h2>サブタイトル</h2>
+           <p>内容</p>
+<!-- 
+
+〜とはのリダイレクトリンク
+用語
+<a href="./glossary/用語.html">⇨用語とは</a>
+ツール/アプリ
+<a href="./howtousetools/ツール.html">⇨ツールとは</a>
+           
+▼なにこれ？　の出し方コピペ用
+<details class="explanation">
+    <summary>質問文</summary>
+    <div class="description">
+        簡易解説
+    </div>
+</details>
+-->
+        </main>
+    </div>
+
+<section id="search" class="search-section">
+    <h2>マニュアルを検索</h2>
+    <form id="search-form">
+        <label for="search-query">キーワード</label>
+        <div class="search-controls">
+            <input
+                id="search-query"
+                type="search"
+                placeholder="例：体育祭、GitHub"
+                autocomplete="off"
+                required
+            >
+            <button type="submit">検索</button>
+        </div>
+    </form>
+    <p id="search-status" aria-live="polite"></p>
+    <ul id="search-results"></ul>
+</section>
+
+    <!-- フッターエリア -->
+    <footer class="footer">
+        <!-- 左側に部活のアイコン指定 -->
+        <div class="club-icon-area">
+            <img src="./images/icon-akikonbu.png" alt="部活アイコン" onerror="this.style.display='none'; this.parentNode.innerText='Akikonbu';">
+        </div>
+
+        <div class="footer-center-content">
+            <!-- 下に少し小さく&copy -->
+            <span class="copyright">&copy; 2026 秋田県立秋田工業高等学校パソコン部</span>
+        </div>
+    </footer>
+<script src="../script.js" defer></script>
+<script src="../_search.js" defer></script>
+
+</body>
+</html>
