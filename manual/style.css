@@ -141,3 +141,64 @@
             font-size: 11px; /* &copy少し小さめ */
             color: #95a5a6;
         }
+.search-section {
+    margin: 2rem 0;
+    padding: 1.25rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.search-controls {
+    display: flex;
+    gap: 0.5rem;
+    max-width: 36rem;
+}
+
+.search-controls input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.6rem;
+}
+
+.search-controls button {
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+}
+
+#search-results li {
+    margin: 0.5rem 0;
+}
+
+.click-text {
+  cursor: pointer;
+  color: #2878d0;
+  text-decoration: underline;
+}
+
+.description {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.description.show {
+  max-height: 200px;
+  opacity: 1;
+  padding: 12px;
+}
+.explanation summary {
+    cursor: pointer;
+}
+
+.explanation .description {
+    margin-top: 0.5em;
+}
+.explanation[open] .description {
+    display: block;
+    max-height: none;
+    opacity: 1;
+    overflow: visible;
+    padding: 12px;
+}
+

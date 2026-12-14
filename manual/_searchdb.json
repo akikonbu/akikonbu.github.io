@@ -1,0 +1,32 @@
+[
+  {
+    "title": "体育祭について",
+    "url": "./database/taiikusai.html",
+    "keywords": "体育祭 学校行事 準備"
+  },
+  {
+    "title": "秋工祭について",
+    "url": "./database/akikosai.html",
+    "keywords": "秋工祭 学校行事 文化祭"
+  },
+  {
+    "title": "体験入学・体験入部について",
+    "url": "./database/taiken.html",
+    "keywords": "体験入学 体験入部 学校行事"
+  },
+  {
+    "title": "簡単なソフト、ツール類の使い方について",
+    "url": "./database/howtousetools.html",
+    "keywords": "ソフト ツール 使い方"
+  },
+  {
+    "title": "GitHubリポジトリの更新",
+    "url": "./database/githubepo-update.html",
+    "keywords": "GitHub リポジトリ 更新 追加"
+  },
+  {
+    "title": "このマニュアルについて",
+    "url": "./database/aboutthismanual.html",
+    "keywords": "マニュアル 使い方 説明"
+  }
+]

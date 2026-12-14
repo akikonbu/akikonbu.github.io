@@ -10,10 +10,10 @@
 
     <!-- ヘッダーエリア -->
     <header class="header">
-        <div class="header-title">Akikoパソコン部マニュアル</div>
+        <div class="header-title">秋工パソコン部マニュアル</div>
         <nav class="header-nav">
             <!-- ホーム -->
-            <a class="nav-link" href="./index.html">
+            <a class="nav-link" href="">
                 <svg viewBox="0 0 24 24">
                     <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
                 </svg>
@@ -42,9 +42,29 @@
             <p><a href="./database/akikosai.html">秋工祭について</a></p>
             <p><a href="./database/taiken.html">体験入学・体験入部について</a></p>
             <p><a href="./database/howtousetools.html">簡単なソフト、ツール類の使い方について</a></p>
+            <p><a href="./database/ConnectToWiFi.html">部活用Wi-Fiの接続方法について</a></p>
+            <!-- <p><a href="./database/***.html">について</a></p> -->
+
         </main>
     </div>
-
+<section id="search" class="search-section">
+    <h2>マニュアルを検索</h2>
+    <form id="search-form">
+        <label for="search-query">キーワード</label>
+        <div class="search-controls">
+            <input
+                id="search-query"
+                type="search"
+                placeholder="例：体育祭、GitHub"
+                autocomplete="off"
+                required
+            >
+            <button type="submit">検索</button>
+        </div>
+    </form>
+    <p id="search-status" aria-live="polite"></p>
+    <ul id="search-results"></ul>
+</section>
     <!-- フッターエリア -->
     <footer class="footer">
         <!-- 左側に部活のアイコン指定 -->
@@ -61,10 +81,11 @@
                 </svg>
                 <span>このマニュアルについて</span>
             </a>
-            <!-- 下に少し小さく&copy -->
-            <span class="copyright">&copy; 2026 Akikoパソコン部</span>
+            <!-- &copy -->
+            <span class="copyright">&copy; 2026 秋田県立秋田工業高等学校パソコン部</span>
         </div>
     </footer>
+<script src="./_search.js" defer></script>
 
 </body>
 </html>
