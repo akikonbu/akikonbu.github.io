@@ -1,1 +1,0 @@
-# akikonbu.github.io
